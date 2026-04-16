@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pairwise Annotation Webapp"
+  short_description: "Build Gradio pairwise annotation sites with QC and analysis."
+  default_prompt: "Use $pairwise-annotation-webapp to design or adapt a pairwise annotation website with multi-annotator assignments, QC, and result analysis."
